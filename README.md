@@ -183,6 +183,8 @@ This list collects community plugins that are installable via `dsh plugin add` (
 - [xiaoyuyu6420/dsh-backup](https://github.com/xiaoyuyu6420/dsh-backup) - One-command backup of DSH user data: /backup, scheduled auto-backup, sha256 checksums and rotation.
 
 
+- [one-dragon/dsh-rules-manager](https://github.com/one-dragon/dsh-rules-manager) - Rule discovery, classification and on-demand injection for DSH: finds rules across CodeBuddy / Cursor / Claude Code rule files, decides whether each is always-on, on demand or disabled, and puts only an index in context - bodies load through the read_rules tool when a description matches the task (943 resident tokens against 9,934 measured on a real project). It never writes a rule file.
+
 ### Skills
 - [creght-dev/skills](https://github.com/creght-dev/skills) - Skills for building websites on the Creght platform: CLI pull/push sync, page and component conventions, CMS, forms, auth, SEO, publishing and version rollback.
 

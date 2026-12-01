@@ -182,6 +182,8 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行
 - [xiaoyuyu6420/dsh-backup](https://github.com/xiaoyuyu6420/dsh-backup) — 一键备份 DSH 用户数据：/backup 命令、定时自动备份、sha256 校验与自动轮换。
 
 
+- [one-dragon/dsh-rules-manager](https://github.com/one-dragon/dsh-rules-manager) - 规则发现、分类与按需注入：扫描 CodeBuddy / Cursor / Claude Code 的规则文件，判定每条规则是常驻、按需还是停用，只把索引放进上下文，正文由 read_rules 工具在描述匹配时读取（真实项目实测常驻 943 token，全量则 9,934）。插件从不写任何规则文件。
+
 ### 🧩 技能包
 - [creght-dev/skills](https://github.com/creght-dev/skills) — Creght 平台建站技能包：CLI 拉取/推送同步、页面与组件规范、CMS、表单、Auth、SEO、发布与版本回滚。
 
